@@ -1,0 +1,10 @@
+String teacherName= "Tess Løvgreen";
+int år=365;
+String by="København";
+boolean b1=true;
+int u=60*24;
+float x=22.12;
+String introduktion="Hej, jeg heddder "+teacherName;
+boolean b2=false;
+double g=2.2 + 33;
+char n='S';
